@@ -12,4 +12,4 @@ resources:
 images:
   - name: churn-api
     newName: ghcr.io/rawdshatnawi/ai381-churn-starter
-    newTag: latest-sha
+    newTag: 3386d63
