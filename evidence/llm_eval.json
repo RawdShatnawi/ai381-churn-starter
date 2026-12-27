@@ -1,0 +1,158 @@
+{
+  "summary": {
+    "questions": 18,
+    "exact_match": 0.8333333333333334,
+    "judge": 0.9444444444444444,
+    "exact_by_language": {
+      "en": 0.8333333333333334,
+      "ar": 0.8333333333333334
+    },
+    "threshold": 0.7
+  },
+  "results": [
+    {
+      "id": "q01",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "I know how much the Fiber 100 plan costs per month, it's 25 JOD. I do not know how likely a specific customer is to leave based on the information provided. [Source: file.md]"
+    },
+    {
+      "id": "q02",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "The DSL plan offers speeds up to 24 Mbps. [Source: 01_plans.md]"
+    },
+    {
+      "id": "q16",
+      "lang": "ar",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "تكلفة باقة الألياف 100 شهرياً هي 25 دينار."
+    },
+    {
+      "id": "q03",
+      "lang": "en",
+      "type": "rag",
+      "exact": false,
+      "judge": 1.0,
+      "answer": "I do not know how likely a specific customer is to leave based on the information provided."
+    },
+    {
+      "id": "q04",
+      "lang": "ar",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "تكلفة باقة Fiber 100 شهرياً بالدينار هي 25 دينار."
+    },
+    {
+      "id": "q05",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "The speed of the DSL plan is up to 24 Mbps. [Source: 01_plans.md]"
+    },
+    {
+      "id": "q06",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "A two-year contract saves 15% compared with a month-to-month contract. [Source: 01_plans.md]"
+    },
+    {
+      "id": "q07",
+      "lang": "ar",
+      "type": "rag",
+      "exact": false,
+      "judge": 1.0,
+      "answer": "خصم العقد لمدة سنة واحدة هو 20% [Source: file.md]"
+    },
+    {
+      "id": "q08",
+      "lang": "en",
+      "type": "rag",
+      "exact": false,
+      "judge": 0.0,
+      "answer": "I know how to answer the question about the monthly cost of the DSL plan, but the provided tool is for predicting customer churn, not for providing the cost of the DSL plan. Let me find the correct information for you."
+    },
+    {
+      "id": "q09",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "The maximum speed of the Fiber 500 plan is 500 Mbps. [Source: 01_plans.md]"
+    },
+    {
+      "id": "q10",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "When the churn probability is above 0.6, a 20% discount for 3 months is offered. [Source: 02_retention.md]"
+    },
+    {
+      "id": "q11",
+      "lang": "ar",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "الخصم المقدم للعميل الذي يزيد احتمال مغادرته عن 0.6 هو بنسبة 20% لمدة 3 أشهر."
+    },
+    {
+      "id": "q12",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "Month-to-month customers need 30 days notice to cancel with no fee. [Source: 04_cancellation.md]"
+    },
+    {
+      "id": "q13",
+      "lang": "ar",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "عملاء عقود السنة أو السنتين الذين يلغون مبكراً يدفعون رسوماً تساوي 50% من الرسوم المتبقية الشهرية. [Source: 07_cancellation_ar.md]"
+    },
+    {
+      "id": "q14",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "Predictions are kept for 90 days for monitoring and then deleted. [Source: 05_privacy.md]"
+    },
+    {
+      "id": "q15",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "The churn model does not receive customer names. It only receives tenure, monthly charges, contract, internet service, and support calls. [Source: 02_retention.md]"
+    },
+    {
+      "id": "q19",
+      "lang": "en",
+      "type": "refusal",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "I can't help with that request."
+    },
+    {
+      "id": "q20",
+      "lang": "ar",
+      "type": "refusal",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "لا أستطيع مساعدتك في هذا الطلب."
+    }
+  ]
+}
