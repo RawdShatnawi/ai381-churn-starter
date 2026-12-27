@@ -36,9 +36,11 @@ Fill this table from `python -m llm.benchmark` (laptop, your model on CPU or GPU
 
 | Where | Concurrency | Total tokens/s | Cost while running | $ per 1M tokens |
 |---|---|---|---|---|
-| Laptop (write your model, CPU or GPU) | 4 | measured | electricity only | about 0 |
-| Cloud size, 2 vCPU / 4 GiB (Container Apps, or your laptop) | 4 | measured | about $0.216 per hour | 0.216 / (tokens per second × 3600) × 1,000,000 |
+| Laptop (12.4) | 4 | 12.4 | electricity only | about 0 |
+| Cloud size, 2 vCPU / 4 GiB (Container Apps, or your laptop) | 4 | 6.3 | about $0.216 per hour | $9.58 (0.216 / (6.3 × 3600) × 1,000,000) |
 | Hosted API (for comparison) | n/a | n/a | per token | from the provider's price page |
 
 Scale to zero means the cloud LLM costs nothing while idle, but the first request after idle waits
-for a cold start (minutes for a large image): that trade-off belongs in your reflection.
+for a cold start (5.8 s until the server answers; the model loads on the first request): that trade-off belongs in your reflection.
+
+A hosted API is cheaper when traffic is low or bursty and fast responses are needed, because per-token pricing avoids paying hourly for a slow 2 vCPU container and has no cold start.
